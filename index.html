@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Anh Thu | Finance ePortfolio</title>
+<meta name="description" content="ePortfolio of Le Anh Thu, RMIT Bachelor of Business (Finance and Business Technology). Equity research, valuation, ESG and development finance.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Le Anh Thu | Finance ePortfolio">
+<meta property="og:description" content="Finance Graduate · Equity and Investment Research. Valuation, ESG and sustainable finance.">
+<meta property="og:image" content="img/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2b1f4a;--plum:#3d2a6b;--violet:#6c4ab6;--violet-2:#8b6fd0;--lav:#f4effb;--lav-2:#e7ddf7;--lav-3:#d6c6f0;
+  --mint:#dff4ea;--mint-2:#bfe8d4;--mint-ink:#1d6e52;--paper:#fffdf8;--muted:#5d5478;--line:#e4dcf1;
+  --gap:#fff3bf;--gap-line:#d4a017;
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --r:16px;--shadow:0 1px 2px rgba(43,31,74,.06),0 8px 24px rgba(43,31,74,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font:16px/1.65 var(--sans);color:var(--ink);background:var(--lav)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--violet)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.serif{font-family:var(--serif);font-weight:400}
+
+/* NAV */
+header.nav{position:sticky;top:0;z-index:30;background:rgba(255,253,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;color:var(--plum);white-space:nowrap}
+.brand span{color:var(--violet);font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.02em;margin-left:4px}
+@media (max-width:1180px){.brand span{display:none}}
+nav{min-width:0;margin-left:auto}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+nav ul::-webkit-scrollbar{display:none}
+nav a{display:block;padding:7px 11px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+nav a:hover{background:var(--lav-2);color:var(--plum)}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#3d2a6b 0%,#5a3d9a 55%,#7a5cc0 100%);color:#fff;padding:72px 0 56px}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,255,255,.35) 0 1.5px,transparent 2px) 0 0/46px 46px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 45%,#000 80%);mask-image:linear-gradient(90deg,transparent 0%,transparent 45%,#000 80%)}
+.hero .wrap{position:relative;z-index:1}
+@media (max-width:720px){.hero::before{-webkit-mask-image:linear-gradient(180deg,transparent 40%,#000 100%);mask-image:linear-gradient(180deg,transparent 40%,#000 100%)}}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;opacity:.9}
+.kicker i{width:28px;height:1px;background:currentColor;display:inline-block}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,7vw,4.6rem);line-height:1;margin:14px 0 12px;letter-spacing:-.01em}
+.hero .tagline{font-size:1.1rem;margin:0 0 18px;color:var(--mint-2);font-weight:500}
+.hero .tagline b{color:#fff;font-weight:500;opacity:.5;margin:0 8px}
+.hero blockquote{margin:0 0 26px;font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.4;max-width:600px;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 28px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.1;color:#fff}
+.stat span{font-size:12.5px;line-height:1.35;display:block;opacity:.85;margin-top:4px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:11px 20px;border-radius:999px;background:var(--mint);color:var(--plum);text-decoration:none;border:0;font:600 15px var(--sans);cursor:pointer}
+.btn:hover{background:#fff}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.btn.dark{background:var(--plum);color:#fff}
+.btn.dark:hover{background:var(--violet)}
+.portrait{position:relative;justify-self:center;width:min(340px,100%)}
+.portrait .frame{border-radius:200px 200px 22px 22px;overflow:hidden;border:6px solid var(--paper);box-shadow:0 20px 50px rgba(20,10,50,.35);background:var(--paper)}
+.portrait .tape{position:absolute;top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg);width:110px;height:28px;background:rgba(191,232,212,.85);border-radius:3px;z-index:1}
+.portrait .badge{position:absolute;bottom:18px;left:-22px;background:var(--paper);color:var(--plum);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:var(--shadow);line-height:1.35}
+.portrait .badge b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem}
+.spark{position:absolute;color:var(--mint-2)}
+.spark svg{display:block}
+.open-banner{margin-top:26px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;background:rgba(255,255,255,.12);border-radius:18px;padding:6px 8px 6px 14px;font-size:14px}
+.open-banner .dot{width:8px;height:8px;border-radius:50%;background:#7ef0b8;box-shadow:0 0 0 4px rgba(126,240,184,.25)}
+.open-banner a{background:var(--mint);color:var(--plum);text-decoration:none;font-weight:600;border-radius:999px;padding:4px 12px}
+
+/* TICKER */
+.ticker{background:var(--plum);color:var(--mint-2);overflow:hidden;white-space:nowrap;border-top:1px solid rgba(255,255,255,.1)}
+.ticker .track{display:inline-flex;gap:42px;padding:11px 0;animation:tick 40s linear infinite;font:500 14px/1 var(--sans);letter-spacing:.02em}
+.ticker span::after{content:"★";color:var(--violet-2);margin-left:42px}
+.ticker span b{color:#fff;font-weight:600}
+.ticker .up{color:#7ef0b8}.ticker .dn{color:#ffb3c7}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:84px 0;position:relative}
+section.alt{background:var(--paper)}
+section.mint{background:var(--mint)}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;align-items:end;margin-bottom:34px}
+.sec-no{font-family:var(--serif);font-size:3.6rem;line-height:.9;color:var(--lav-3);grid-row:span 2}
+.alt .sec-no{color:var(--lav-2)}
+.sec-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--violet)}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.4vw,2.8rem);line-height:1.05;margin:2px 0 0;color:var(--plum)}
+.sec-intro{max-width:760px;color:var(--muted);margin:-10px 0 34px;font-size:1.05rem}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
+.alt .card{background:#fff}
+.tag{display:inline-block;background:var(--lav-2);color:var(--plum);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:500;margin:3px 5px 3px 0}
+.tag.mint{background:var(--mint);color:var(--mint-ink)}
+.label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--violet)}
+.muted{color:var(--muted)}
+.refs .card{display:flex;flex-direction:column}
+.refs blockquote{margin:6px 0 18px;font-family:var(--serif);font-size:1.12rem;line-height:1.5;color:var(--ink,#2a2140);flex:1}
+.refs blockquote::before{content:"\201C";display:block;font-size:3rem;line-height:.6;color:var(--lav-3);margin-bottom:6px}
+.refs .who b{display:block;color:var(--plum)}
+.refs .who span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted);min-height:2.9em}
+.gap{background:var(--gap);border:1px dashed var(--gap-line);border-radius:5px;padding:0 5px;font-style:italic;color:#6b5200}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.about figure{margin:0;position:relative}
+.about figure img{border-radius:var(--r);box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.about figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 22px;font-size:15px}
+.facts dt{font-weight:600;color:var(--violet)}
+.facts dd{margin:0}
+.about p{margin:0 0 14px}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.values div{background:var(--lav);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.45}
+.values b{display:block;font-family:var(--serif);font-weight:400;font-size:1.1rem;color:var(--plum)}
+
+/* PROJECTS */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 26px}
+.filters button{border:1px solid var(--lav-3);background:#fff;color:var(--plum);border-radius:999px;padding:7px 15px;font:500 14px var(--sans);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.proj{display:flex;flex-direction:column;position:relative;overflow:hidden}
+.proj::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--violet),var(--mint-2))}
+.proj .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.proj .code{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--violet);letter-spacing:.06em}
+.proj .num{font-family:var(--serif);font-size:2rem;color:var(--lav-3);line-height:1}
+.proj .claim{font-family:var(--serif);font-style:italic;color:var(--mint-ink);font-size:1.08rem;margin:6px 0 2px}
+.proj h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.2;margin:4px 0 10px;color:var(--plum)}
+.proj p.desc{margin:0 0 14px;font-size:15px}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
+.metrics div{background:var(--lav);border-radius:12px;padding:10px 12px}
+.metrics b{display:block;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.1;color:var(--plum)}
+.metrics span{font-size:12.5px;color:var(--muted);line-height:1.35;display:block}
+.proj .focus{font-size:14px;margin:0 0 8px}
+.proj .tools{margin:0 0 14px}
+.caption{margin-top:auto;border-top:1px dashed var(--lav-3);padding-top:12px;font-size:13.5px}
+.caption .cmeta{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.dlg-body .cap-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0 0 8px;padding:14px 16px;background:var(--lav);border-radius:12px;font-size:14px}
+.dlg-body .cap-dl dt{font-weight:600;color:var(--muted)}
+.dlg-body .cap-dl dd{margin:0}
+.dlg-body .focus{margin:12px 0 6px;font-size:14.5px}.dlg-body .tools{margin:0 0 4px}
+.caption dl{display:grid;grid-template-columns:max-content 1fr;gap:2px 12px;margin:0 0 12px}
+.caption dt{font-weight:600;color:var(--muted)}
+.caption dd{margin:0}
+.proj .actions{display:flex;flex-wrap:wrap;gap:8px}
+.proj .actions .btn{padding:8px 15px;font-size:14px}
+.btn.line{background:#fff;color:var(--plum);border:1px solid var(--lav-3)}
+.btn.line:hover{background:var(--lav)}
+.detail{display:none}
+.proj[hidden]{display:none}
+.carousel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 18px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:var(--lav-3) transparent;-webkit-overflow-scrolling:touch}
+.carousel::-webkit-scrollbar{height:6px}.carousel::-webkit-scrollbar-thumb{background:var(--lav-3);border-radius:9px}
+.carousel .proj{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;min-width:0}
+.car-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}
+.car-count{font:600 13px ui-monospace,Menlo,monospace;color:var(--violet);letter-spacing:.06em}
+.car-btns{display:flex;gap:8px}
+.car-btns button{width:42px;height:42px;border-radius:50%;border:1px solid var(--lav-3);background:#fff;color:var(--plum);font-size:18px;cursor:pointer}
+.car-btns button:hover{background:var(--plum);color:#fff}
+.car-btns button:disabled{opacity:.35;cursor:default;background:#fff;color:var(--plum)}
+.swipe-hint{font-size:13px;color:var(--muted)}
+@media (max-width:980px){.carousel .proj{flex-basis:calc((100% - 20px)/2)}}
+@media (max-width:720px){
+  .road[style]{grid-template-columns:1fr!important}.carousel .proj{flex-basis:86%}}
+
+/* DIALOG */
+dialog{border:0;border-radius:20px;padding:0;max-width:760px;width:calc(100% - 28px);max-height:88vh;box-shadow:0 30px 80px rgba(20,10,50,.4);color:var(--ink)}
+dialog::backdrop{background:rgba(43,31,74,.55);backdrop-filter:blur(2px)}
+.dlg-head{position:sticky;top:0;background:var(--plum);color:#fff;padding:20px 24px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;z-index:1}
+.dlg-head h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:4px 0 0;line-height:1.2}
+.dlg-head .code{font:600 12px ui-monospace,Menlo,monospace;color:var(--mint-2);letter-spacing:.06em}
+.dlg-close{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer;flex:none}
+.dlg-body{padding:6px 24px 26px}
+.dlg-body h4{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--violet);margin:20px 0 6px}
+.dlg-body p,.dlg-body ul{margin:0 0 6px;font-size:15px}
+.dlg-body ul{padding-left:20px}
+
+/* MOTION */
+.timeline::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--draw,0%);background:linear-gradient(var(--violet),var(--violet-2));transition:height .15s linear}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .tl-item.reveal{transform:translateX(-18px)}
+.js .tl-item.reveal.in{transform:none}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(43,31,74,.06),0 16px 36px rgba(43,31,74,.12)}
+.cap-panels.card:hover,.timeline .card:hover{transform:none}
+@media print{.js .reveal{opacity:1!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.timeline::after{display:none}.card:hover{transform:none}}
+
+/* TIMELINE */
+.star{display:grid;grid-template-columns:88px 1fr;gap:8px 14px;margin:10px 0 14px;font-size:14.5px}
+.star dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--violet);padding-top:3px}
+.star dd{margin:0;line-height:1.55}
+.tl-item.mint .star dt{color:var(--mint-ink)}
+@media (max-width:720px){.star{grid-template-columns:1fr;gap:2px}.star dd{margin-bottom:8px}}
+
+.timeline{position:relative;margin-left:14px;border-left:2px dashed var(--lav-3);padding-left:30px}
+.tl-item{position:relative;margin-bottom:26px}
+.tl-item::before{content:"";position:absolute;left:-41px;top:26px;width:18px;height:18px;border-radius:50%;background:var(--paper);border:4px solid var(--violet)}
+.tl-item.mint::before{border-color:var(--mint-ink)}
+.tl-card{display:grid;grid-template-columns:1fr 280px;gap:24px}
+.tl-card.nophoto{grid-template-columns:1fr}
+.tl-card h3{font-family:var(--serif);font-weight:400;font-size:1.4rem;margin:2px 0 2px;color:var(--plum);line-height:1.2}
+.tl-meta{font-size:14px;color:var(--muted);margin:0 0 10px}
+.tl-card ul{margin:0 0 12px;padding-left:20px}
+.tl-card li{margin-bottom:4px}
+.tl-photos{display:grid;gap:10px;align-content:start}
+.tl-photos figure{margin:0}
+.tl-photos img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.tl-photos img.tall{aspect-ratio:3/4}
+.tl-photos figcaption{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.4}
+.sub-h{font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--plum);margin:44px 0 18px}
+
+/* CAPABILITIES */
+.cap-x{display:grid;grid-template-columns:290px 1fr;gap:24px;align-items:start}
+.cap-tabs{display:flex;flex-direction:column;gap:8px}
+.cap-tab{display:flex;align-items:center;gap:12px;text-align:left;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;cursor:pointer;transition:all .2s}
+.cap-tab .icon{width:38px;height:38px;flex:none;border-radius:10px;background:var(--lav-2);display:grid;place-items:center;color:var(--violet);transition:all .2s}
+.cap-tab span{display:flex;flex-direction:column;font-weight:600;font-size:15px}
+.cap-tab small{font-size:11px;letter-spacing:.12em;color:var(--muted);font-weight:700}
+.cap-tab:hover{border-color:var(--violet-2);transform:translateX(3px)}
+.cap-tab[aria-selected="true"]{background:var(--plum);border-color:var(--plum);color:#fff;box-shadow:var(--shadow)}
+.cap-tab[aria-selected="true"] small{color:var(--lav-3)}
+.cap-tab[aria-selected="true"] .icon{background:var(--violet);color:#fff}
+.cap-tab:focus-visible{outline:3px solid var(--violet-2);outline-offset:2px}
+.cap-panels{padding:28px;min-height:100%}
+.cap-panel:not([hidden]){animation:capIn .35s ease}
+@keyframes capIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cap-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.cap-head h3{font-family:var(--serif);font-weight:400;font-size:2rem;margin:0;color:var(--plum)}
+.cap-count{font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--violet)}
+.cap-steps{display:grid;gap:12px}
+.cap-steps .step{border:1px solid var(--line);border-left:4px solid var(--violet-2);border-radius:12px;padding:14px 16px;background:#fff}
+.cap-steps .step p{margin:4px 0 0;font-size:15px}
+.cap-steps .step.mintbg{background:var(--mint);border-color:var(--mint-2);border-left-color:var(--mint-ink)}
+.cap-steps .step.mintbg .label{color:var(--mint-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{font-size:13px;font-weight:600;text-decoration:none;color:var(--violet);background:var(--lav);border:1px solid var(--lav-3);border-radius:999px;padding:5px 12px;transition:all .2s}
+.chip:hover{background:var(--violet);color:#fff;border-color:var(--violet)}
+.cap-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+@media (max-width:900px){
+  .cap-x{grid-template-columns:1fr}
+  .cap-tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .cap-tab{flex:none;scroll-snap-align:start}
+  .cap-tab:hover{transform:none}
+  .cap-panels{padding:20px}
+  .cap-head h3{font-size:1.6rem}
+}
+.cap{display:flex;flex-direction:column;gap:10px}
+.cap .icon{width:44px;height:44px;border-radius:12px;background:var(--lav-2);display:grid;place-items:center;color:var(--violet)}
+.cap h3{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:0;color:var(--plum)}
+.cap .part{font-size:14.5px}
+.cap .part .label{display:block;margin-bottom:2px}
+.cap .part.mintbg{background:var(--mint);border-radius:10px;padding:10px 12px;margin-top:auto}
+.cap .part.mintbg .label{color:var(--mint-ink)}
+
+/* SKILLS */
+.skillgroup h3{font-family:var(--serif);font-weight:400;font-size:1.3rem;margin:0 0 10px;color:var(--plum)}
+.bars{display:grid;gap:10px;margin-top:6px}
+.bar{font-size:14px}
+.bar .row{display:flex;justify-content:space-between;gap:8px}
+.bar .track{height:8px;background:var(--lav-2);border-radius:999px;overflow:hidden;margin-top:4px}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--violet),var(--violet-2));border-radius:999px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--lav-2);color:var(--plum);font-weight:600}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+
+/* AWARDS */
+.award img{border-radius:12px;margin-bottom:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.award img.contain{object-fit:contain;background:var(--lav)}
+.award h3{font-family:var(--serif);font-weight:400;font-size:1.3rem;margin:4px 0;color:var(--plum)}
+
+/* ROADMAP */
+.road{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.road .yr{background:#fff;border-radius:14px;padding:16px;border:1px solid var(--line)}
+.road .yr b{font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--violet);display:block}
+.road .yr .role{font-weight:600;font-size:14px;color:var(--mint-ink);margin:2px 0 8px}
+.road .yr ul{margin:0;padding-left:16px;font-size:13.5px}
+.road .yr li{margin-bottom:4px}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery figure{margin:0}
+.gallery img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.gallery figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+
+/* CONTACT */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px}
+.contact-list{list-style:none;padding:0;margin:0 0 20px}
+.contact-list li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.contact-list .label{min-width:84px;padding-top:3px}
+form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form label{display:block;font-size:13.5px;font-weight:600;color:var(--plum);margin:0 0 12px}
+form input,form select,form textarea{display:block;width:100%;margin-top:5px;padding:10px 12px;border:1px solid var(--lav-3);border-radius:10px;font:15px var(--sans);background:#fff;color:var(--ink)}
+form textarea{min-height:110px;resize:vertical}
+.form-note{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+
+footer{background:var(--plum);color:#d9cdf3;text-align:center;padding:30px 0;font-size:14px}
+footer a{color:var(--mint-2)}
+#draft-banner{position:fixed;bottom:14px;left:14px;right:14px;max-width:540px;margin:0 auto;background:#6b5200;color:#fff;padding:10px 14px;border-radius:12px;font-size:14px;z-index:40;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#draft-banner button{float:right;background:none;border:0;color:#fff;font-size:18px;cursor:pointer;line-height:1}
+
+@media (max-width:980px){
+  .g3{grid-template-columns:1fr 1fr}
+  .road{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .tl-card{grid-template-columns:1fr 220px}
+  .values{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .road[style]{grid-template-columns:1fr!important}
+  .hero{padding:40px 0 40px}
+  .hero .wrap,.about,.contact,.g2,.g3,.paths,.tl-card,.gallery{grid-template-columns:1fr}
+  .portrait{order:-1;width:220px}
+  .portrait .badge{left:auto;right:-18px;bottom:-12px}
+  .road{grid-template-columns:1fr}
+  section{padding:58px 0}
+  .sec-no{font-size:2.6rem}
+  .brand{display:none}
+  .timeline{margin-left:6px;padding-left:22px}
+  .tl-item::before{left:-33px}
+  form .row2{grid-template-columns:1fr}
+  .caption dl,.facts{grid-template-columns:1fr}
+  .caption dd,.facts dd{margin-bottom:4px}
+}
+@media print{header.nav,#draft-banner,.ticker,.filters,.proj .actions,form{display:none}section{break-inside:avoid;padding:24px 0}.detail{display:block}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">Le Anh Thu <span>– Finance Graduate</span></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#references">References</a></li>
+        <li><a href="#pathway">Pathway</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<div class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="kicker"><i></i>Initiating coverage · RMIT University · 2026</span>
+      <h1>Le Anh Thu</h1>
+      <p class="tagline">Finance Graduate<b>·</b>Equity and Investment Research</p>
+      <blockquote>“My goal is to help direct capital to drive equality and sustainable development.”</blockquote>
+      <div class="stats">
+        <div class="stat"><b>5</b><span>equity valuation reports written at VPS Securities</span></div>
+        <div class="stat"><b>10+</b><span>RMIT students mentored in equity valuation</span></div>
+        <div class="stat"><b>92%</b><span>mentee satisfaction in end-of-semester survey</span></div>
+        <div class="stat"><b>65%</b><span>of Blue Dragon students improved their English grades</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn" href="#projects">↓ Explore my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+      <div class="open-banner"><span class="dot" aria-hidden="true"></span>Open to graduate &amp; analyst roles from 2027 <a href="#contact">Let’s connect</a></div>
+    </div>
+    <div class="portrait">
+      <div class="frame"><img src="img/portrait.jpg" alt="Portrait of Le Anh Thu" width="900" height="900"></div>
+      <div class="badge"><b>Investment Analyst Intern</b>VPS Securities, Hanoi</div>
+      <span class="spark" style="top:8%;right:-14px" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
+      <span class="spark" style="bottom:30%;right:-26px;color:#fff;opacity:.7" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-label="Highlights">
+  <div class="track">
+    <span><b>5</b> valuation reports published at VPS Securities</span>
+    <span><b>ACTA–RMIT</b> Best Dealer Runner-Up</span>
+    <span><b>IELTS</b> 8.0</span>
+    <span><b>Bloomberg</b> Market Concepts</span>
+    <span><b>MOS</b> Excel Specialist</span>
+    <span><b>5</b> valuation reports published at VPS Securities</span>
+    <span><b>ACTA–RMIT</b> Best Dealer Runner-Up</span>
+    <span><b>IELTS</b> 8.0</span>
+    <span><b>Bloomberg</b> Market Concepts</span>
+    <span><b>MOS</b> Excel Specialist</span>
+  </div>
+</div>
+
+<!-- ============ 01 ABOUT ============ -->
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">01</span><span class="sec-label">Company profile</span><h2>About me</h2></div>
+    <div class="about">
+      <figure>
+        <img src="img/vps-port-visit.jpg" alt="Le Anh Thu in a hard hat and safety vest during a port site visit" width="750" height="1000" loading="lazy">
+        <figcaption>On site at Gemadept’s Nam Dinh Vu Port with the VPS research team, gathering first-hand evidence for an equity report (2026).</figcaption>
+      </figure>
+      <div>
+        <dl class="facts">
+          <dt>Name</dt><dd>Le Anh Thu (Lê Anh Thư)</dd>
+          <dt>Program</dt><dd>Bachelor of Business, double major in Finance and Business Technology</dd>
+          <dt>Institution</dt><dd>RMIT University (2023 to January 2027)</dd>
+          <dt>Based in</dt><dd>Hanoi, Vietnam</dd>
+          <dt>Languages</dt><dd>Vietnamese (native) · English (IELTS 8.0) · Mandarin (upper-intermediate)</dd>
+        </dl>
+        <p>I am a final-year Finance and Business Technology student with hands-on experience in equity research. As an Investment Analyst Intern at <strong>VPS Securities</strong>, I write valuation reports on listed Vietnamese companies, combining DCF and relative valuation with site visits and industry analysis.</p>
+        <p>My coursework and projects cover valuation, portfolio and bond risk, econometrics and ESG analysis, including a capstone on greenwashing at HSBC. I am particularly interested in how capital allocation can support sustainable, long-term economic growth.</p>
+        <p><strong>What I’m looking for:</strong> graduate and analyst roles in equity or investment research, ESG and sustainable finance, with a long-term path into development finance.</p>
+        <p style="margin-top:18px">
+          <span class="tag">Equity Research</span><span class="tag">Valuation</span><span class="tag">ESG &amp; Sustainable Finance</span><span class="tag">Development Finance</span><span class="tag mint">R · SQL · Excel · Power BI</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">02</span><span class="sec-label">Coverage universe</span><h2>Projects &amp; artefacts</h2></div>
+    <p class="sec-intro">Nine pieces of work from my internship and degree, starting with the work closest to my career goals in equity research, ESG and development finance. Each shows what I can do, how I did it, and why it matters for my career. Swipe through them, open “View details” for the full story, or read the full report.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="val">Valuation &amp; research</button>
+      <button type="button" aria-pressed="false" data-f="risk">Risk &amp; markets</button>
+      <button type="button" aria-pressed="false" data-f="impact">ESG &amp; impact</button>
+      <button type="button" aria-pressed="false" data-f="data">Data &amp; technology</button>
+    </div>
+    <div class="car-nav">
+      <div><span class="car-count" id="car-count">01 / 09</span> <span class="swipe-hint">· swipe or use the arrows</span></div>
+      <div class="car-btns"><button type="button" id="car-prev" aria-label="Previous projects">←</button><button type="button" id="car-next" aria-label="Next projects">→</button></div>
+    </div>
+
+    <div class="carousel" id="proj-grid" tabindex="0" aria-label="Projects, scroll sideways">
+
+      <!-- 01 DPM -->
+      <article class="card proj" data-cat="val">
+        <div class="top"><span class="code">RPT-01 · EQUITY RESEARCH</span><span class="num">01</span></div>
+        <p class="claim">I can write research that investors act on.</p>
+        <h3>DPM (PetroVietnam Fertilizer &amp; Chemicals) Equity Research Report</h3>
+        <p class="desc">A full sell-side report on DPM for VPS clients, arguing that urea prices have peaked and the next driver is the company’s chemicals investment cycle.</p>
+        <div class="metrics"><div><b>BUY</b><span>fair value 25,705 VND per share</span></div><div><b>+16.8%</b><span>expected return vs. 22,000 VND reference price</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu, VPS Securities equity research · 9 October 2026</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/dpm-equity-research-vps.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>DPM: Past the urea cycle peak, upside lies in the chemicals investment cycle (report in Vietnamese)</dd>
+          <dt>Author</dt><dd>Le Anh Thu, VPS Securities equity research</dd>
+          <dt>Date</dt><dd>9 October 2026</dd>
+          <dt>Why it matters</dt><dd>Real workplace proof that I can produce the core output of an equity research analyst, my target first role.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> earnings forecasting, blended valuation, commodity price drivers</p>
+          <p class="tools"><span class="tag">DCF</span><span class="tag">EV/EBITDA</span><span class="tag">P/E</span><span class="tag">Excel</span><span class="tag">Financial statement analysis</span></p>
+          <h4>The challenge</h4><p>Urea prices spiked to 908 USD/tonne in April 2026 during the Middle East conflict, then fell back to about 400 USD/tonne. Investors needed to know whether DPM’s record 2026 earnings could last.</p>
+          <h4>My role</h4><p>Sole author as an equity research intern at VPS Securities: I built the forecasts and valuation model and wrote the full report.</p>
+          <h4>Approach</h4><ul><li>Forecast DPM’s revenue and profit for 2026 to 2030 from volume, price and gas-cost assumptions.</li><li>Valued the company with a blend of DCF, EV/EBITDA and normalised P/E, weighted 50:25:25.</li><li>Tracked macro risks such as oil and LNG prices during the Strait of Hormuz disruption.</li></ul>
+          <h4>Findings</h4><p>Profits ease in 2H2026 as urea prices normalise but still beat company guidance. The 11.7 trillion VND capex plan for 2026 to 2030 moves DPM into higher-value chemicals.</p>
+          <h4>Recommendation</h4><p>BUY, fair value 25,705 VND per share (+16.8%).</p>
+          <h4>Evidence</h4><p>Published VPS research report, shared with VPS’s permission.</p>
+          <h4>Capabilities demonstrated</h4><p>Expert · Digitally Adept · Critically Engaged</p>
+          <h4>Skills acquired</h4><p>Professional report writing in Vietnamese, commodity cycle analysis, blended valuation.</p>
+        </div>
+      </article>
+
+      <!-- 02 HSBC -->
+      <article class="card proj" data-cat="impact">
+        <div class="top"><span class="code">RPT-02 · ESG &amp; SUSTAINABLE FINANCE</span><span class="num">02</span></div>
+        <p class="claim">I can test sustainability claims against evidence.</p>
+        <h3>HSBC: Greenwashing and the Impact of ESG on Performance and Stability</h3>
+        <p class="desc">My Finance capstone, written with a classmate: comparing HSBC’s net-zero commitments with its fossil-fuel financing, then testing with regression whether ESG scores actually affect the bank’s profitability and stability.</p>
+        <div class="metrics"><div><b>ROE ▲</b><span>ESG linked to higher profitability in the short term</span></div><div><b>Z-score</b><span>stability benefits only appear over longer horizons</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu with one classmate · June 2026</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/hsbc-esg-greenwashing.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>ESG Strategies: Impact on Performance and Stability (HSBC case study)</dd>
+          <dt>Author</dt><dd>Le Anh Thu with one classmate</dd>
+          <dt>Date</dt><dd>June 2026</dd>
+          <dt>Course</dt><dd>Applied Finance: A Case Study Approach (BAFI3276), Finance capstone</dd>
+          <dt>Why it matters</dt><dd>This project turned my interest in fairness into a career direction: ESG analysis and sustainable finance.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> greenwashing, ESG regulation, empirical testing</p>
+          <p class="tools"><span class="tag">OLS regression</span><span class="tag">Refinitiv ESG scores</span><span class="tag">FCA SDR</span><span class="tag">ISSB</span><span class="tag mint">SDG 13</span></p>
+          <h4>The challenge</h4><p>HSBC has pledged large sums to sustainable finance while still financing carbon-intensive sectors. Is its ESG story credible, and does ESG performance pay off?</p>
+          <h4>My role</h4><p>Co-authored with one classmate.</p>
+          <h4>Approach</h4><ul><li>Reviewed UK and international frameworks (FCA SDR, UK Green Finance Strategy, ISSB, Paris Agreement).</li><li>Analysed HSBC’s greenwashing incidents, its defence and the critique.</li><li>Regressed ROE and Z-score on current and lagged Refinitiv ESG scores, controlling for GDP growth and inflation.</li></ul>
+          <h4>Findings</h4><p>ESG performance is positively associated with profitability in the short term, while stability benefits emerge only over longer horizons. The small sample limits statistical power.</p>
+          <h4>Recommendation</h4><p>Strengthen independent ESG verification, accelerate decarbonisation and improve ESG rating transparency.</p>
+          <h4>Capabilities demonstrated</h4><p>Critically Engaged · Ethical Global Citizen · Expert</p>
+          <h4>Skills acquired</h4><p>ESG regulation, greenwashing analysis, applied econometrics.</p>
+        </div>
+      </article>
+
+      <!-- 03 GENDER -->
+      <article class="card proj" data-cat="impact">
+        <div class="top"><span class="code">RPT-03 · FINANCIAL INCLUSION</span><span class="num">03</span></div>
+        <p class="claim">I can connect capital markets to inclusion.</p>
+        <h3>Capital Conversations: Does Gender Bias Join the Talk?</h3>
+        <p class="desc">A research report on how gender bias in capital markets limits financing for women-led SMEs, across bank credit, venture capital and business networks.</p>
+        <div class="metrics"><div><b>$1.7T</b><span>credit gap faced by women-owned SMEs (IFC 2022)</span></div><div><b>SDG 1</b><span>linked to Target 1.4: equal access to financial services</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu · May 2024</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/gender-bias-capital-markets-smes.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Capital Conversations: Does Gender Bias Join the Talk?</dd>
+          <dt>Author</dt><dd>Le Anh Thu</dd>
+          <dt>Date</dt><dd>May 2024</dd>
+          <dt>Course</dt><dd>Business Decision Making</dd>
+          <dt>Why it matters</dt><dd>Women’s access to capital is the topic I plan to research in a master’s and work on in development finance.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> literature synthesis, research gaps, policy interventions</p>
+          <p class="tools"><span class="tag">Thematic literature review</span><span class="tag">Research design</span><span class="tag mint">SDG 1</span><span class="tag mint">SDG 5</span></p>
+          <h4>The challenge</h4><p>Research question: how does gender bias in the capital market affect financing access for women-led SMEs?</p>
+          <h4>My role</h4><p>Individual research project.</p>
+          <h4>Approach</h4><p>A thematic review of studies on access to capital, credit markets, equity financing, market dynamics and policy reforms, linked to SDG 1 with the Grameen Bank as a case.</p>
+          <h4>Findings</h4><p>Women-led SMEs face higher loan rejection, stricter terms, less venture funding and weaker networks, even after controlling for business characteristics.</p>
+          <h4>Recommendation</h4><p>Gender-specific loan programs, financial literacy training and unconscious-bias training for lenders; future research on intersectional and cross-country effects.</p>
+          <h4>Capabilities demonstrated</h4><p>Ethical Global Citizen · Critically Engaged</p>
+          <h4>Skills acquired</h4><p>Academic research and synthesis, policy thinking.</p>
+        </div>
+      </article>
+
+      <!-- 04 RAJASTHAN -->
+      <article class="card proj" data-cat="data impact">
+        <div class="top"><span class="code">RPT-04 · DATA &amp; DEVELOPMENT</span><span class="num">04</span></div>
+        <p class="claim">I can turn messy data into development insight.</p>
+        <h3>What Drives Household Income in Rural Rajasthan, India?</h3>
+        <p class="desc">A team econometric study of 2012 household data on how farm income, assets, caste, education, irrigation, rainfall and business-association membership shape rural incomes.</p>
+        <div class="metrics"><div><b>1,369</b><span>households after cleaning 662 missing values</span></div><div><b>R² 0.70</b><span>share of income variation explained by the final model</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu with four teammates · January 2025</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/rajasthan-household-income-econometrics.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Empirical Team Project: Determinants of Household Income in Rajasthan</dd>
+          <dt>Author</dt><dd>Le Anh Thu with four teammates</dd>
+          <dt>Date</dt><dd>January 2025</dd>
+          <dt>Course</dt><dd>Basic Econometrics</dd>
+          <dt>Why it matters</dt><dd>Shows how access to institutions and credit shapes poverty, the core question in development finance.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> data cleaning, regression diagnostics, poverty policy</p>
+          <p class="tools"><span class="tag">R</span><span class="tag">OLS</span><span class="tag">KNN &amp; median imputation</span><span class="tag">Log transformation</span><span class="tag">Gauss–Markov checks</span><span class="tag mint">SDG 1</span></p>
+          <h4>The challenge</h4><p>Rajasthan is India’s second-largest state, with deep inequality and over 70% of farmland rain-fed. Which factors raise or hold back rural household income, and what role do irrigation and business associations play?</p>
+          <h4>My role</h4><p>One of five team members. I led the data transformation, the diagnostic statistics, the tests of the five OLS assumptions, and the policy recommendations.</p>
+          <h4>Approach</h4><ul><li>Cleaned the dataset: median and KNN imputation for missing values, and recoded text entries into numbers.</li><li>Transformed skewed variables (log farm income, squared household size) and handled outliers.</li><li>Estimated three OLS models and tested them against the Gauss–Markov assumptions.</li></ul>
+          <h4>Findings</h4><p>Farm income is the strongest driver of household income. Business-association membership and household assets also raise income. Irrigation and rainfall had unexpected negative effects, pointing to inefficient water systems.</p>
+          <h4>Recommendation</h4><p>Help farmers sell directly to consumers by upgrading the Apni Mandi market scheme, and adopt drip and sprinkler micro-irrigation, which can save up to 50% of water and energy.</p>
+          <h4>Capabilities demonstrated</h4><p>Digitally Adept · Critically Engaged · Connected</p>
+          <h4>Skills acquired</h4><p>Data cleaning and imputation in R, regression diagnostics, evidence-based policy writing.</p>
+        </div>
+      </article>
+
+      <!-- 05 PORTFOLIO -->
+      <article class="card proj" data-cat="risk">
+        <div class="top"><span class="code">RPT-05 · RISK MANAGEMENT</span><span class="num">05</span></div>
+        <p class="claim">I can measure and hedge portfolio risk.</p>
+        <h3>Investment Portfolio Risk Management</h3>
+        <p class="desc">Built a value-and-growth portfolio of Visa, Cisco, Johnson &amp; Johnson and Oracle, measured its downside risk, then designed option and swap strategies to manage it.</p>
+        <div class="metrics"><div><b>$41.6K</b><span>10-day 95% Value-at-Risk (Expected Shortfall $62.8K)</span></div><div><b>6.14%</b><span>client borrowing cost after interest-rate swap, down from 6.50%</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu · November 2025</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/portfolio-risk-management.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Investment Portfolio Risk Management Report</dd>
+          <dt>Author</dt><dd>Le Anh Thu</dd>
+          <dt>Date</dt><dd>November 2025</dd>
+          <dt>Course</dt><dd>Derivatives and Risk Management (BAFI1026)</dd>
+          <dt>Why it matters</dt><dd>Investment analysts must protect returns as well as find them; this shows I can quantify and hedge risk.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> portfolio construction, VaR and Expected Shortfall, derivatives hedging</p>
+          <p class="tools"><span class="tag">VaR / CVaR</span><span class="tag">Protective put</span><span class="tag">Collar</span><span class="tag">Straddle &amp; strangle</span><span class="tag">Interest-rate swap</span><span class="tag">Excel</span></p>
+          <h4>The challenge</h4><p>Build a diversified equity portfolio for long-term growth, then limit its downside in an uncertain rate environment.</p>
+          <h4>My role</h4><p>Individual project: stock selection, risk modelling, hedging design and report.</p>
+          <h4>Approach</h4><ul><li>Selected four stocks across payments, networking, healthcare and cloud for sector balance.</li><li>Calculated portfolio VaR and Expected Shortfall from daily returns and covariances.</li><li>Hedged Visa with a protective put and a collar; used a long straddle and strangle on Oracle to trade volatility.</li><li>Designed an interest-rate swap based on comparative advantage.</li></ul>
+          <h4>Findings</h4><p>Actual 10-day performance was a $22,850 profit, within the risk limits. The swap gave both counterparties a combined 1% saving and cut the client’s total interest to $122,800 over two years.</p>
+          <h4>Capabilities demonstrated</h4><p>Expert · Digitally Adept</p>
+          <h4>Skills acquired</h4><p>Quantitative risk measurement, options strategy design, swap structuring.</p>
+        </div>
+      </article>
+
+      <!-- 06 BONDS -->
+      <article class="card proj" data-cat="risk">
+        <div class="top"><span class="code">RPT-06 · FIXED INCOME</span><span class="num">06</span></div>
+        <p class="claim">I understand how bond markets price time and risk.</p>
+        <h3>Government Bond Trading Simulation</h3>
+        <p class="desc">A five-person trading team managing a government bond portfolio: duration and convexity analysis, a live cash-flow-matching trading session, and a 2025 US yield curve forecast.</p>
+        <div class="metrics"><div><b>3</b><span>portfolio strategies tested in the trading session</span></div><div><b>Portfolio C</b><span>high-YTM bonds delivered the lowest total cost</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu with four teammates · May 2025</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/government-bond-trading-simulation.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Group Trading Simulation Project Report</dd>
+          <dt>Author</dt><dd>Le Anh Thu with four teammates</dd>
+          <dt>Date</dt><dd>May 2025</dd>
+          <dt>Course</dt><dd>Money and Debt Markets (BAFI3273)</dd>
+          <dt>Why it matters</dt><dd>Bond pricing and liability matching underpin public and development finance, my long-term field.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> immunisation, interest-rate sensitivity, macro forecasting</p>
+          <p class="tools"><span class="tag">Duration</span><span class="tag">Convexity</span><span class="tag">Cash-flow matching</span><span class="tag">Yield curve analysis</span></p>
+          <h4>The challenge</h4><p>Meet a stream of future liabilities at the lowest cost by buying the right government bonds, then forecast where US yields would go.</p>
+          <h4>My role</h4><p>One of five traders. I led the bond duration and convexity analysis and the immunisation (cash-flow matching) strategy.</p>
+          <h4>Approach</h4><ul><li>Compared the duration and convexity of UK and Netherlands 10-year bonds.</li><li>Ran three cash-flow-matching portfolios (low-coupon, high-coupon, high-YTM) in a timed trading session.</li><li>Forecast the 2025 US yield curve from inflation, jobs, GDP, FX, budget and cash-rate outlooks.</li></ul>
+          <h4>Findings</h4><p>The high-YTM portfolio achieved the best investment cost. The team forecast a gradual downward shift in the US yield curve in 2025 as inflation eased and rates were cut.</p>
+          <h4>Capabilities demonstrated</h4><p>Expert · Connected · Adaptive (decisions under time pressure)</p>
+          <h4>Skills acquired</h4><p>Fixed-income analytics, trading under time pressure, macro-to-market reasoning.</p>
+        </div>
+      </article>
+
+      <!-- 07 SONIC -->
+      <article class="card proj" data-cat="val">
+        <div class="top"><span class="code">RPT-07 · VALUATION</span><span class="num">07</span></div>
+        <p class="claim">I can value a listed company from first principles.</p>
+        <h3>Sonic Healthcare (ASX: SHL) Stock Valuation</h3>
+        <p class="desc">A team equity report valuing a global medical diagnostics company with dividend and free-cash-flow models, backed by strategic, macro and technical analysis.</p>
+        <div class="metrics"><div><b>$24.91</b><span>three-stage DDM intrinsic value vs. $22.43 share price</span></div><div><b>BUY</b><span>stock undervalued by about 11%</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu with three teammates · October 2025</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/sonic-healthcare-valuation.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Sonic Healthcare Stock Valuation Report</dd>
+          <dt>Author</dt><dd>Le Anh Thu with three teammates</dd>
+          <dt>Date</dt><dd>October 2025</dd>
+          <dt>Course</dt><dd>Equity Investment and Portfolio Management (BAFI1042)</dd>
+          <dt>Why it matters</dt><dd>Shows I can reach a clear buy or sell call from a model, the daily work of an investment analyst.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> intrinsic valuation, profitability drivers, investment recommendation</p>
+          <p class="tools"><span class="tag">DDM</span><span class="tag">FCFE</span><span class="tag">DuPont ROE</span><span class="tag">CAPM</span><span class="tag">Porter &amp; SWOT</span></p>
+          <h4>The challenge</h4><p>Decide whether Sonic Healthcare was an attractive investment for the next 6 to 12 months after post-COVID testing revenue fell away.</p>
+          <h4>My role</h4><p>One of four team members. I built the FCFE valuation model.</p>
+          <h4>Approach</h4><ul><li>Valued the stock with a three-stage DDM and an FCFE model, cross-checked with P/E and P/B multiples.</li><li>Analysed ROE (DuPont), ROIC and balance-sheet strength.</li><li>Added macro, industry (Porter, SWOT), ESG risk and technical analysis.</li></ul>
+          <h4>Findings</h4><p>Both models put value above the $22.43 share price, supported by defensive cash flows, global diversification and low ESG risk.</p>
+          <h4>Recommendation</h4><p>BUY.</p>
+          <h4>Capabilities demonstrated</h4><p>Expert · Connected (teamwork) · Critically Engaged</p>
+          <h4>Skills acquired</h4><p>Dividend and cash-flow valuation, writing an investment thesis, team project management.</p>
+        </div>
+      </article>
+
+      <!-- 08 VINAMILK -->
+      <article class="card proj" data-cat="val">
+        <div class="top"><span class="code">RPT-08 · CORPORATE FINANCE</span><span class="num">08</span></div>
+        <p class="claim">I can judge whether an investment creates value.</p>
+        <h3>Vinamilk Capital Budgeting and Malaysia Expansion</h3>
+        <p class="desc">Evaluated two Vinamilk expansion projects in Malaysia (organic fresh milk and UHT milk) with a full free-cash-flow model, sensitivity analysis and a risk plan.</p>
+        <div class="metrics"><div><b>+$1.15M</b><span>NPV of Project 1, IRR 10.64% vs. 7.48% WACC</span></div><div><b>−$88K</b><span>NPV of Project 2, so it was rejected</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu · August 2024</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/vinamilk-capital-budgeting.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Vinamilk Capital Budgeting and Market Expansion Business Report</dd>
+          <dt>Author</dt><dd>Le Anh Thu</dd>
+          <dt>Date</dt><dd>August 2024</dd>
+          <dt>Course</dt><dd>Corporate Finance</dd>
+          <dt>Why it matters</dt><dd>Project appraisal (NPV, IRR) is exactly how development banks decide which projects to fund.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> WACC, project cash flows, investment decision, FX risk</p>
+          <p class="tools"><span class="tag">NPV &amp; IRR</span><span class="tag">WACC / CAPM</span><span class="tag">Payback</span><span class="tag">Sensitivity analysis</span><span class="tag">Excel</span></p>
+          <h4>The challenge</h4><p>Advise Vietnam’s largest dairy company which of two Malaysian projects to fund.</p>
+          <h4>My role</h4><p>Individual project: built the model and wrote the recommendation.</p>
+          <h4>Approach</h4><ul><li>Estimated a 7.48% WACC from ten years of Vinamilk financials and CAPM.</li><li>Forecast revenue, costs, depreciation, tax, capex and working capital using Malaysian inflation and adjusted sales growth.</li><li>Calculated NPV, IRR and payback in Excel, then stress-tested key inputs.</li></ul>
+          <h4>Findings</h4><p>Project 1 has a positive NPV, an IRR above the cost of capital and a shorter payback; Project 2 does not.</p>
+          <h4>Recommendation</h4><p>Invest in Project 1. Manage VND/MYR exchange-rate risk with hedging and use AI demand forecasting to limit cost overruns.</p>
+          <h4>Capabilities demonstrated</h4><p>Expert · Digitally Adept · Critically Engaged</p>
+          <h4>Skills acquired</h4><p>Capital budgeting, cost of capital estimation, financial risk planning.</p>
+        </div>
+      </article>
+
+      <!-- 09 CYBER -->
+      <article class="card proj" data-cat="data risk">
+        <div class="top"><span class="code">RPT-09 · TECHNOLOGY RISK</span><span class="num">09</span></div>
+        <p class="claim">I can price technology risk for a financial institution.</p>
+        <h3>National Credit Information Center (CIC): Cyber Risk Assessment and Controls</h3>
+        <p class="desc">Board advice after the September 2025 incident in which attackers claimed to hold 160 million+ CIC credit records: a risk assessment, a costed control plan and a NIST mapping.</p>
+        <div class="metrics"><div><b>−60%</b><span>expected annual loss after the proposed controls</span></div><div><b>+157%</b><span>return on Phase 1 controls, paying back in about 6 months</span></div></div>
+        <div class="caption"><p class="cmeta">Le Anh Thu · November 2026</p>
+        <div class="actions"><button class="btn dark" type="button" data-open>View details</button><a class="btn line" href="artefacts/cic-cyber-risk-management.pdf" target="_blank" rel="noopener">Read report (PDF) →</a></div></div>
+        <div class="detail">
+          <dl class="cap-dl">
+          <dt>Title</dt><dd>Cybersecurity Risk Assessment and Control Mitigation Plan</dd>
+          <dt>Author</dt><dd>Le Anh Thu</dd>
+          <dt>Date</dt><dd>November 2026</dd>
+          <dt>Course</dt><dd>Introduction to Cyber Security (INTE2586)</dd>
+          <dt>Why it matters</dt><dd>Brings my Business Technology major to finance: data risk is now a core risk for banks and credit bureaus.</dd>
+        </dl>
+          <p class="focus"><strong>Focus:</strong> risk assessment, cost-benefit analysis, governance frameworks</p>
+          <p class="tools"><span class="tag">ISO/IEC 27005</span><span class="tag">5×5 risk matrix</span><span class="tag">NPV / CBA</span><span class="tag">NIST CSF 2.0</span></p>
+          <h4>The challenge</h4><p>Vietnam’s national credit bureau faced a claimed breach of more than 160 million borrower records. Which risks matter most, and which controls are worth paying for?</p>
+          <h4>My role</h4><p>Individual project: risk assessment, cost-benefit model and board recommendations.</p>
+          <h4>Approach</h4><ul><li>Identified five risks and rated them on a 5×5 likelihood and impact matrix under ISO/IEC 27005.</li><li>Costed four controls (privileged access and MFA, database monitoring, immutable backups, incident response).</li><li>Mapped all controls to the six NIST CSF 2.0 functions.</li></ul>
+          <h4>Findings</h4><p>Two risks are High (credential-based data extraction and ransomware/DoS), carrying an expected loss of about VND 45 billion (US$1.7 million) a year.</p>
+          <h4>Recommendation</h4><p>Phase the investment: start with access management and incident response, then add monitoring and backups once vendor quotes confirm costs.</p>
+          <h4>Capabilities demonstrated</h4><p>Digitally Adept · Critically Engaged · Expert</p>
+          <h4>Skills acquired</h4><p>Cyber risk quantification, control design, board-level communication.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 EXPERIENCE ============ -->
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">03</span><span class="sec-label">Track record</span><h2>Experience</h2></div>
+    <p class="sec-intro">From teaching in Hanoi to bookkeeping in Melbourne to equity research at VPS: each role built a skill I now use as an analyst.</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="card tl-card">
+          <div>
+            <span class="label">Professional · Current</span>
+            <h3>Investment Analyst Intern</h3>
+            <p class="tl-meta">VPS Securities · Hanoi · August 2026 to present</p>
+            <ul><li>Research listed Vietnamese companies and sectors for VPS clients.</li><li>Analyse financial statements: profitability, financial position and cash flow.</li><li>Build DCF, EV/EBITDA and P/E valuation models in Excel.</li><li>Visited Gemadept’s Nam Dinh Vu Port to check management’s story on the ground.</li><li>Published <strong>5</strong> valuation reports, including a sole-authored BUY call on DPM (<strong>+16.8%</strong>).</li></ul>
+            <span class="tag">Equity research</span><span class="tag">Valuation</span><span class="tag">Report writing</span>
+          </div>
+          <div class="tl-photos">
+            <figure><img src="img/vps-research-team.jpg" alt="VPS research team group photo at the entrance of Nam Dinh Vu Port" width="1200" height="899" loading="lazy"><figcaption>With the VPS equity research team at Nam Dinh Vu Port.</figcaption></figure>
+            <figure><img src="img/vps-port-team-selfie.jpg" alt="Le Anh Thu and colleagues in hard hats touring the port" width="1100" height="825" loading="lazy"><figcaption>Touring the terminal with colleagues.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="card tl-card">
+          <div>
+            <span class="label">Leadership</span>
+            <h3>Peer Mentor, Equity Investment &amp; Portfolio Management</h3>
+            <p class="tl-meta">RMIT University · Melbourne · March to June 2026 (Semester 1)</p>
+            <ul><li>Mentored <strong>10+</strong> students in Equity Investment &amp; Portfolio Management.</li><li>Ran sessions on equity valuation, portfolio construction and risk management.</li><li>Broke DCF, CAPM and beta estimation into simple step-by-step frameworks.</li><li>Tracked each mentee’s progress through structured check-ins.</li><li>Achieved <strong>92%</strong> mentee satisfaction and an RMIT Certificate of Appreciation.</li></ul>
+            <span class="tag">Mentoring</span><span class="tag">Communication</span><span class="tag">Leadership</span>
+          </div>
+          <div class="tl-photos">
+            <figure><img class="tall" src="img/peer-mentor-certificate.jpg" alt="RMIT Library Certificate of Appreciation for Peer Mentoring Program Volunteer, Semester 1 2026" width="636" height="900" loading="lazy"><figcaption>RMIT Certificate of Appreciation, Peer Mentoring Program, Semester 1 2026.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="card tl-card nophoto">
+          <div>
+            <span class="label">Professional</span>
+            <h3>Bookkeeping</h3>
+            <p class="tl-meta">Dodee Paidang Restaurant · Melbourne · September 2025 to June 2026</p>
+            <ul><li>Processed <strong>AUD 8,000 to 12,000</strong> in daily cash and card sales.</li><li>Kept sales and expense records in the POS system for weekly reports.</li><li>Reconciled transaction logs against sales summaries to resolve discrepancies.</li></ul>
+            <span class="tag">Reconciliation</span><span class="tag">Accuracy</span><span class="tag">Financial reporting</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="card tl-card nophoto">
+          <div>
+            <span class="label">Teaching</span>
+            <h3>Freelance English Tutor &amp; English Teaching Assistant</h3>
+            <p class="tl-meta">Hanoi and online · Freelance tutor, December 2023 to June 2025 · Teaching Assistant, July 2023 to June 2025</p>
+            <ul><li>Assisted lead teachers in classes of <strong>25 to 35</strong> students.</li><li>Kept weekly progress records and updated parents on learning strategies.</li><li>Ran my own tutoring practice, from lesson design to scheduling and invoicing.</li></ul>
+            <span class="tag">Initiative</span><span class="tag">Self-management</span><span class="tag">Stakeholder communication</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Community engagement &amp; social impact</h3>
+    <div class="timeline">
+      <div class="tl-item mint">
+        <div class="card tl-card">
+          <div>
+            <span class="label" style="color:var(--mint-ink)">Volunteering</span>
+            <h3>Volunteer English Tutor</h3>
+            <p class="tl-meta">Blue Dragon Children’s Foundation · Hanoi · December 2024 to June 2025</p>
+            <ul><li>Taught English <strong>6</strong> hours a week to <strong>12</strong> disadvantaged children aged <strong>6 to 17</strong>.</li><li>Adapted lesson plans and materials for a mixed-ability group.</li><li>Tracked progress through regular assessment and feedback.</li><li>Helped <strong>65%</strong> of students improve their English grades.</li></ul>
+          </div>
+          <div class="tl-photos">
+            <figure><img src="img/blue-dragon-class.jpg" alt="Le Anh Thu handing out worksheets in an English class; students' faces are blurred" width="1200" height="899" loading="lazy"><figcaption>Running an English class for Blue Dragon students (faces blurred to protect the children’s privacy).</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="tl-item mint">
+        <div class="card tl-card">
+          <div>
+            <span class="label" style="color:var(--mint-ink)">Volunteering · Ongoing</span>
+            <h3>Volunteer Food Distributor</h3>
+            <p class="tl-meta">E Hospital · Hanoi · March 2024 to present</p>
+            <ul><li>Distribute free meals every Sunday at E Hospital’s charity food point.</li><li>Serve <strong>100+</strong> patients and family members each session alongside fellow volunteers.</li><li>Volunteered every week since March 2024.</li></ul>
+            <p class="muted" style="font-size:14.5px">Outside formal roles, I donate monthly to a cat rescue organisation from my tutoring income (my cat, Chôm, was adopted from one) and have joined orphanage volunteering activities.</p>
+          </div>
+          <div class="tl-photos">
+            <figure><img src="img/e-hospital-food.jpg" alt="Le Anh Thu in an orange volunteer vest serving food at E Hospital" width="750" height="562" loading="lazy"><figcaption>Serving free meals at E Hospital, Hanoi.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 CAPABILITIES ============ -->
+<section id="capabilities">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">04</span><span class="sec-label">Investment thesis</span><h2>Graduate capabilities</h2></div>
+    <p class="sec-intro">How my work shows the six RMIT Bachelor of Business graduate capabilities, how each one shaped me, and what I will develop next. Select a capability to explore it.</p>
+    <div class="cap-x">
+      <div class="cap-tabs" role="tablist" aria-label="Graduate capabilities">
+        <button class="cap-tab" role="tab" id="cap-tab-0" aria-controls="cap-panel-0" aria-selected="true" tabindex="0"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><span><small>01</small>Expert</span></button>
+        <button class="cap-tab" role="tab" id="cap-tab-1" aria-controls="cap-panel-1" aria-selected="false" tabindex="-1"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><span><small>02</small>Digitally Adept</span></button>
+        <button class="cap-tab" role="tab" id="cap-tab-2" aria-controls="cap-panel-2" aria-selected="false" tabindex="-1"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><span><small>03</small>Critically Engaged</span></button>
+        <button class="cap-tab" role="tab" id="cap-tab-3" aria-controls="cap-panel-3" aria-selected="false" tabindex="-1"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><span><small>04</small>Ethical Global Citizen</span></button>
+        <button class="cap-tab" role="tab" id="cap-tab-4" aria-controls="cap-panel-4" aria-selected="false" tabindex="-1"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20c0-3 2.5-5 5-5s5 2 5 5M12 20c0-3 2.5-5 5-5s5 2 5 5"/></svg></div><span><small>05</small>Connected</span></button>
+        <button class="cap-tab" role="tab" id="cap-tab-5" aria-controls="cap-panel-5" aria-selected="false" tabindex="-1"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 4v5h-5"/></svg></div><span><small>06</small>Adaptive</span></button>
+      </div>
+      <div class="cap-panels card">
+        <div class="cap-panel" role="tabpanel" id="cap-panel-0" aria-labelledby="cap-tab-0">
+          <div class="cap-head"><span class="cap-count">01 / 06</span><h3>Expert</h3></div>
+          <div class="cap-steps">
+            <div class="step"><span class="label">Evidence</span><p>DPM report at VPS, Sonic Healthcare valuation, portfolio risk and Vinamilk models.</p><div class="chips"><a class="chip" href="#projects" data-proj="RPT-01">DPM report →</a><a class="chip" href="#projects" data-proj="RPT-07">Sonic Healthcare →</a><a class="chip" href="#projects" data-proj="RPT-05">Portfolio risk →</a><a class="chip" href="#projects" data-proj="RPT-08">Vinamilk →</a></div></div>
+            <div class="step"><span class="label">How it shaped me</span><p>Writing for real investors at VPS showed me that a model only matters if it leads to a clear, defensible call.</p></div>
+            <div class="step mintbg"><span class="label">Next step</span><p>Project finance and credit analysis (IPFA certificate) for development finance work.</p></div>
+          </div>
+          <div class="cap-nav"><button type="button" class="btn line" data-cap-step="-1">← Previous</button><button type="button" class="btn dark" data-cap-step="1">Next capability →</button></div>
+        </div>
+        <div class="cap-panel" role="tabpanel" id="cap-panel-1" aria-labelledby="cap-tab-1" hidden>
+          <div class="cap-head"><span class="cap-count">02 / 06</span><h3>Digitally Adept</h3></div>
+          <div class="cap-steps">
+            <div class="step"><span class="label">Evidence</span><p>Rajasthan income model in R, HSBC ESG regressions, CIC cyber risk model; Excel (MOS), SQL, Power BI and Tableau.</p><div class="chips"><a class="chip" href="#projects" data-proj="RPT-04">Rajasthan model →</a><a class="chip" href="#projects" data-proj="RPT-02">HSBC regressions →</a><a class="chip" href="#projects" data-proj="RPT-09">CIC cyber risk →</a></div></div>
+            <div class="step"><span class="label">How it shaped me</span><p>Business Technology taught me to treat data and systems as sources of risk as well as insight.</p></div>
+            <div class="step mintbg"><span class="label">Next step</span><p>An R project on a Vietnam ESG dataset, and stronger SQL.</p></div>
+          </div>
+          <div class="cap-nav"><button type="button" class="btn line" data-cap-step="-1">← Previous</button><button type="button" class="btn dark" data-cap-step="1">Next capability →</button></div>
+        </div>
+        <div class="cap-panel" role="tabpanel" id="cap-panel-2" aria-labelledby="cap-tab-2" hidden>
+          <div class="cap-head"><span class="cap-count">03 / 06</span><h3>Critically Engaged</h3></div>
+          <div class="cap-steps">
+            <div class="step"><span class="label">Evidence</span><p>Testing HSBC’s sustainability claims against its financing; questioning whether DPM’s peak earnings could last.</p><div class="chips"><a class="chip" href="#projects" data-proj="RPT-02">HSBC greenwashing →</a><a class="chip" href="#projects" data-proj="RPT-01">DPM report →</a></div></div>
+            <div class="step"><span class="label">How it shaped me</span><p>I now look for the gap between what organisations say and what the numbers show.</p></div>
+            <div class="step mintbg"><span class="label">Next step</span><p>Impact evaluation methods to judge whether projects deliver what they promise.</p></div>
+          </div>
+          <div class="cap-nav"><button type="button" class="btn line" data-cap-step="-1">← Previous</button><button type="button" class="btn dark" data-cap-step="1">Next capability →</button></div>
+        </div>
+        <div class="cap-panel" role="tabpanel" id="cap-panel-3" aria-labelledby="cap-tab-3" hidden>
+          <div class="cap-head"><span class="cap-count">04 / 06</span><h3>Ethical Global Citizen</h3></div>
+          <div class="cap-steps">
+            <div class="step"><span class="label">Evidence</span><p>Gender bias and SME finance research, rural poverty in Rajasthan, Blue Dragon tutoring, weekly E Hospital volunteering.</p><div class="chips"><a class="chip" href="#projects" data-proj="RPT-03">Gender bias in SME finance →</a><a class="chip" href="#projects" data-proj="RPT-04">Rajasthan poverty →</a><a class="chip" href="#experience">Community work →</a></div></div>
+            <div class="step"><span class="label">How it shaped me</span><p>I stopped seeing finance and fairness as a choice; capital allocation is where they meet.</p></div>
+            <div class="step mintbg"><span class="label">Next step</span><p>Development economics and climate finance courses; following World Bank, ADB, UNDP and OECD research.</p></div>
+          </div>
+          <div class="cap-nav"><button type="button" class="btn line" data-cap-step="-1">← Previous</button><button type="button" class="btn dark" data-cap-step="1">Next capability →</button></div>
+        </div>
+        <div class="cap-panel" role="tabpanel" id="cap-panel-4" aria-labelledby="cap-tab-4" hidden>
+          <div class="cap-head"><span class="cap-count">05 / 06</span><h3>Connected</h3></div>
+          <div class="cap-steps">
+            <div class="step"><span class="label">Evidence</span><p>Peer mentoring 10+ students (92% satisfaction), four team projects, the VPS research team.</p><div class="chips"><a class="chip" href="#experience">Peer mentoring →</a><a class="chip" href="#references">References →</a><a class="chip" href="#projects" data-proj="RPT-06">Bond trading team →</a></div></div>
+            <div class="step"><span class="label">How it shaped me</span><p>Explaining DCF to others made me understand it better myself.</p></div>
+            <div class="step mintbg"><span class="label">Next step</span><p>Grow my professional network in sustainable and development finance.</p></div>
+          </div>
+          <div class="cap-nav"><button type="button" class="btn line" data-cap-step="-1">← Previous</button><button type="button" class="btn dark" data-cap-step="1">Next capability →</button></div>
+        </div>
+        <div class="cap-panel" role="tabpanel" id="cap-panel-5" aria-labelledby="cap-tab-5" hidden>
+          <div class="cap-head"><span class="cap-count">06 / 06</span><h3>Adaptive</h3></div>
+          <div class="cap-steps">
+            <div class="step"><span class="label">Evidence</span><p>Studying and working across Hanoi and Melbourne; bookkeeping, tutoring and research roles; ACTA–RMIT dealing award.</p><div class="chips"><a class="chip" href="#experience">Experience →</a><a class="chip" href="#awards">ACTA–RMIT award →</a></div></div>
+            <div class="step"><span class="label">How it shaped me</span><p>An industry guest session taught me that careers don’t have to be linear, so I take opportunities before I feel fully ready.</p></div>
+            <div class="step mintbg"><span class="label">Next step</span><p>Build experience in ESG and sustainability roles despite starting with limited exposure.</p></div>
+          </div>
+          <div class="cap-nav"><button type="button" class="btn line" data-cap-step="-1">← Previous</button><button type="button" class="btn dark" data-cap-step="1">Next capability →</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 SKILLS & EDUCATION ============ -->
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">05</span><span class="sec-label">Toolkit</span><h2>Skills, tools &amp; education</h2></div>
+    <div class="grid g3">
+      <div class="card skillgroup">
+        <h3>Finance &amp; investment</h3>
+        <span class="tag">Financial statement analysis</span><span class="tag">DCF, DDM, FCFE</span><span class="tag">Multiples valuation</span><span class="tag">Capital budgeting</span><span class="tag">VaR &amp; hedging</span><span class="tag">Fixed income</span><span class="tag">ESG analysis</span>
+      </div>
+      <div class="card skillgroup">
+        <h3>Data &amp; technology</h3>
+        <span class="tag">Excel (MOS certified)</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Econometrics (OLS)</span><span class="tag">Cyber risk (ISO 27005, NIST CSF)</span>
+      </div>
+      <div class="card skillgroup">
+        <h3>Languages</h3>
+        <div class="bars">
+          <div class="bar"><div class="row"><span>Vietnamese</span><span class="muted">Native</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+          <div class="bar"><div class="row"><span>English</span><span class="muted">Fluent · IELTS 8.0</span></div><div class="track"><div class="fill" style="width:90%"></div></div></div>
+          <div class="bar"><div class="row"><span>Mandarin</span><span class="muted">Upper-intermediate</span></div><div class="track"><div class="fill" style="width:60%"></div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Skills backed by evidence</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Skill</th><th scope="col">Where I used it</th></tr></thead>
+        <tbody>
+          <tr><td>Equity valuation</td><td>DPM report (VPS), Sonic Healthcare valuation, peer mentoring on DCF and CAPM</td></tr>
+          <tr><td>Risk management</td><td>Portfolio VaR and hedging, CIC cyber risk assessment, bond immunisation</td></tr>
+          <tr><td>Project appraisal</td><td>Vinamilk NPV and IRR, CIC control cost-benefit analysis</td></tr>
+          <tr><td>Econometrics &amp; data</td><td>Rajasthan household income model in R, HSBC ESG regressions</td></tr>
+          <tr><td>Research &amp; writing</td><td>Gender bias in capital markets, HSBC case study, VPS report in Vietnamese</td></tr>
+          <tr><td>Accuracy &amp; reconciliation</td><td>Bookkeeping at Dodee Paidang</td></tr>
+          <tr><td>Communication &amp; teaching</td><td>Peer mentoring, Blue Dragon and freelance tutoring</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-h">Education</h3>
+    <div class="grid g2">
+      <div class="card">
+        <span class="label">2023 to January 2027</span>
+        <h3 class="serif" style="font-size:1.4rem;margin:4px 0;color:var(--plum)">RMIT University, Hanoi &amp; Melbourne</h3>
+        <p class="muted" style="margin:0 0 10px">Bachelor of Business, Finance and Business Technology double major · GPA 3.3</p>
+        <p style="font-size:15px">Studying on two campuses taught me to work across cultures and adapt quickly. The Finance major gave me valuation, risk and markets; Business Technology added data, analytics and cyber governance.</p>
+        <p class="label" style="margin:14px 0 6px">Coursework highlights</p>
+        <span class="tag">Equity Investment &amp; Portfolio Management</span><span class="tag">Derivatives &amp; Risk Management</span><span class="tag">Applied Finance: A Case Study Approach</span><span class="tag">Corporate Finance</span><span class="tag">Money &amp; Debt Markets</span><span class="tag">Basic Econometrics</span><span class="tag">Business Decision Making</span><span class="tag">Introduction to Cyber Security</span>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <span class="label">2020 to 2023</span>
+          <h3 class="serif" style="font-size:1.3rem;margin:4px 0;color:var(--plum)">Chuyen Ngoai Ngu High School, Hanoi</h3>
+          <p class="muted" style="margin:0">Foreign Language Specialised High School · Chinese major</p>
+        </div>
+        <div class="card">
+          <span class="label">Certifications</span>
+          <ul style="margin:8px 0 0;padding-left:20px">
+            <li>Bloomberg Market Concepts (Bloomberg for Education)</li>
+            <li>Microsoft Office Specialist: Excel 2016</li>
+            <li>IELTS Academic 8.0</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 AWARDS ============ -->
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">06</span><span class="sec-label">Performance</span><h2>Awards &amp; recognition</h2></div>
+    <div class="grid g3">
+      <div class="card award">
+        <img src="img/acta-rmit-dealing.jpg" alt="Participants of the ACTA–RMIT Market Dealing Competition in the RMIT trading room holding certificates" width="1200" height="720" loading="lazy">
+        <span class="label">June 2026 · Melbourne</span>
+        <h3>Best Dealer Runner-Up, Round 3</h3>
+        <p class="muted" style="font-size:14.5px;margin:0">ACTA–RMIT Market Dealing Competition, held in RMIT’s trading room.</p>
+      </div>
+      <div class="card award">
+        <img class="contain" src="img/peer-mentor-certificate.jpg" alt="RMIT Peer Mentoring Program certificate" width="636" height="900" loading="lazy">
+        <span class="label">Semester 1, 2026 · RMIT Library</span>
+        <h3>Certificate of Appreciation</h3>
+        <p class="muted" style="font-size:14.5px;margin:0">RMIT Peer Mentoring Program Volunteer, for enriching the academic journey of RMIT students.</p>
+      </div>
+      <div class="card award">
+        <img class="contain" src="img/bmc-certificate.jpg" alt="Bloomberg Market Concepts Certificate of Completion awarded to Anh Thu Le" width="1100" height="772" loading="lazy">
+        <span class="label">Bloomberg for Education</span>
+        <h3>Bloomberg Market Concepts</h3>
+        <p class="muted" style="font-size:14.5px;margin:0">Certificate of completion covering economics, currencies, fixed income and equities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 REFERENCES ============ -->
+<section id="references" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">07</span><span class="sec-label">Analyst views</span><h2>References</h2></div>
+    <div class="grid g3 refs">
+      <div class="card"><span class="label">Workplace</span><blockquote>Thu demonstrated strong analytical skills through company research, financial statement analysis and valuation. She was responsible, detail-oriented and receptive to feedback, showing strong potential to develop further in financial analysis.</blockquote><div class="who"><b>Le Duc Khanh</b><span>Director, Equity Analysis Department, VPS Securities</span></div></div>
+      <div class="card"><span class="label">Academic</span><blockquote>Throughout my Finance courses, Thu demonstrated a strong understanding of financial concepts and the ability to apply theoretical knowledge to practical problems. Her analytical thinking and commitment provide a strong foundation for further academic and professional development.</blockquote><div class="who"><b>Nguyen Truong Giang</b><span>Lecturer, RMIT University Hanoi</span></div></div>
+      <div class="card"><span class="label">Academic · Finance Capstone</span><blockquote>In her Finance Capstone project, Thu demonstrated independent research, critical thinking and an interest in the relationship between finance and sustainable development. Her group’s submission was among the best of the batch in terms of research and technicality.</blockquote><div class="who"><b>Thanh Nguyen</b><span>Lecturer, RMIT University Melbourne</span></div></div>
+    </div>
+    <p class="muted" style="margin-top:18px;font-size:14.5px">Referee contact details are available on request.</p>
+  </div>
+</section>
+
+<!-- ============ 08 PATHWAY ============ -->
+<section id="pathway" class="mint">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no" style="color:var(--mint-2)">08</span><span class="sec-label" style="color:var(--mint-ink)">Forward guidance</span><h2>Career pathway</h2></div>
+    <p class="sec-intro" style="color:#33584a">My common thread is one question: how money and information flow, and who is held accountable. I aim to grow from equity research into ESG and sustainable finance, and ultimately into development finance.</p>
+    <div class="road" style="grid-template-columns:repeat(3,1fr)">
+      <div class="yr"><b>Now</b><div class="role">Equity &amp; Investment Research</div><ul><li>Build depth in valuation, financial analysis and sector research</li></ul></div>
+      <div class="yr"><b>Next</b><div class="role">ESG &amp; Sustainable Finance</div><ul><li>Apply research skills to sustainability claims, climate risk and responsible investment</li></ul></div>
+      <div class="yr"><b>Long term</b><div class="role">Development Finance</div><ul><li>Help direct capital to projects that widen economic opportunity</li></ul></div>
+    </div>
+    <p style="margin:22px 0 0;color:#33584a;font-size:15px"><strong>Currently building:</strong> the CFA Institute Sustainable Investing Certificate, project finance and development economics knowledge, plus stronger R and SQL.</p>
+  </div>
+</section>
+
+<!-- ============ 09 CONTACT ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">09</span><span class="sec-label">Delivery details</span><h2>Get in touch</h2></div>
+    <div class="contact">
+      <div>
+        <p style="margin-top:0">I’m open to graduate and analyst roles in equity research, investment, ESG and development finance from 2027, and always happy to have a coffee chat.</p>
+        <ul class="contact-list">
+          <li><span class="label">Email</span><a href="mailto:leanhthu695@gmail.com">leanhthu695@gmail.com</a></li>
+          <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/anh-thu-le-00603633b/" target="_blank" rel="noopener">linkedin.com/in/anh-thu-le-00603633b</a></li>
+          <li><span class="label">Location</span>Hanoi, Vietnam</li>
+        </ul>
+        <div class="btns">
+          <a class="btn" style="background:var(--violet);color:#fff" href="files/CV_Le_Anh_Thu.pdf" target="_blank" rel="noopener">Download CV →</a>
+          <a class="btn dark" href="https://www.linkedin.com/in/anh-thu-le-00603633b/" target="_blank" rel="noopener">LinkedIn →</a>
+          <a class="btn line" href="mailto:leanhthu695@gmail.com">Email me →</a>
+        </div>
+      </div>
+      <form class="card" id="chat-form">
+        <h3 class="serif" style="font-size:1.4rem;margin:0 0 14px;color:var(--plum)">Schedule a chat</h3>
+        <div class="row2">
+          <label>Full name<input name="name" required autocomplete="name"></label>
+          <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <div class="row2">
+          <label>Purpose
+            <select name="purpose"><option>Internship</option><option>Graduate role</option><option>Coffee chat</option><option>Collaboration</option><option>Project enquiry</option><option>Other</option></select>
+          </label>
+          <label>Preferred time
+            <select name="time"><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekday evening</option><option>Weekend</option></select>
+          </label>
+        </div>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button class="btn dark" type="submit">Send request →</button>
+        <p class="form-note">This opens your email app with the message ready to send. Nothing is stored on this site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Le Anh Thu · Finance &amp; Business Technology · RMIT University · <a href="#home">↑ Back to top</a></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-head"><div><span class="code" id="dlg-code"></span><h3 id="dlg-title"></h3></div><button class="dlg-close" type="button" aria-label="Close" data-close>✕</button></div>
+  <div class="dlg-body" id="dlg-body"></div>
+</dialog>
+
+<!-- Draft helper: counts highlighted gaps. Hides itself once every .gap is removed. -->
+<div id="draft-banner" hidden><button aria-label="Hide" onclick="this.parentNode.hidden=true">×</button><span></span></div>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg');
+
+  /* motion: reveals, count-up, timeline draw */
+  (function(){
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.documentElement.classList.add('js');
+    var els=document.querySelectorAll('.sec-head,.sec-intro,.tl-item,.refs .card,#awards .card,#skills .card,.cap-x,.about > *,.paths > *');
+    if('IntersectionObserver' in window&&!reduce){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+      els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=((i%3)*80)+'ms';io.observe(el);});
+    }
+    if(!reduce){
+      document.querySelectorAll('.stat b').forEach(function(b){
+        var m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;
+        var end=+m[1],suf=m[2],t0=Date.now()+300;b.textContent='0'+suf;
+        (function f(){var k=Math.max(0,Math.min(1,(Date.now()-t0)/1400));b.textContent=Math.round(end*(1-Math.pow(1-k,3)))+suf;if(k<1)setTimeout(f,30);})();
+      });
+      var tls=document.querySelectorAll('.timeline');
+      function draw(){tls.forEach(function(tl){var r=tl.getBoundingClientRect(),vh=innerHeight;var k=Math.max(0,Math.min(1,(vh*.75-r.top)/r.height));tl.style.setProperty('--draw',(k*100)+'%');});}
+      addEventListener('scroll',draw,{passive:true});draw();
+    }
+  })();
+
+  /* capability explorer */
+  (function(){
+    var tabs=[].slice.call(document.querySelectorAll('.cap-tab'));
+    if(!tabs.length)return;
+    function show(i,focus){
+      i=(i+tabs.length)%tabs.length;
+      tabs.forEach(function(t,j){
+        var on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+      });
+      if(focus)tabs[i].focus();
+      tabs[i].scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'});
+    }
+    function cur(){return tabs.findIndex(function(t){return t.getAttribute('aria-selected')==='true';});}
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){show(i);});
+      t.addEventListener('keydown',function(e){
+        if(['ArrowDown','ArrowRight'].indexOf(e.key)>-1){e.preventDefault();show(i+1,true);}
+        if(['ArrowUp','ArrowLeft'].indexOf(e.key)>-1){e.preventDefault();show(i-1,true);}
+      });
+    });
+    document.querySelectorAll('[data-cap-step]').forEach(function(b){
+      b.addEventListener('click',function(){show(cur()+parseInt(b.getAttribute('data-cap-step'),10));});
+    });
+    document.querySelectorAll('.chip[data-proj]').forEach(function(c){
+      c.addEventListener('click',function(e){
+        var code=c.getAttribute('data-proj'),target=null;
+        document.querySelectorAll('#proj-grid .proj').forEach(function(p){if(p.querySelector('.code').textContent.indexOf(code)===0)target=p;});
+        if(!target)return;
+        e.preventDefault();
+        var btn=target.querySelector('[data-open]');if(btn)btn.click();
+      });
+    });
+  })();
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var card=b.closest('.proj');
+      document.getElementById('dlg-code').textContent=card.querySelector('.code').textContent;
+      document.getElementById('dlg-title').textContent=card.querySelector('h3').textContent;
+      var body=document.getElementById('dlg-body');
+      body.innerHTML=card.querySelector('.detail').innerHTML;
+      var a=card.querySelector('.actions a');
+      if(a){var p=document.createElement('p');p.style.marginTop='22px';var l=a.cloneNode(true);l.className='btn dark';p.appendChild(l);body.appendChild(p);}
+      if(dlg.showModal){dlg.showModal();}else{dlg.setAttribute('open','');}
+      dlg.scrollTop=0;
+    });
+  });
+  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.hasAttribute('data-close'))dlg.close();});
+
+  var btns=document.querySelectorAll('.filters button');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    var f=b.dataset.f;
+    document.querySelectorAll('.proj').forEach(function(c){c.hidden=!(f==='all'||c.dataset.cat.split(' ').indexOf(f)>-1);});
+    car.scrollLeft=0;upd();
+  });});
+
+  var car=document.getElementById('proj-grid'),prev=document.getElementById('car-prev'),next=document.getElementById('car-next'),cnt=document.getElementById('car-count');
+  function vis(){return Array.prototype.filter.call(car.querySelectorAll('.proj'),function(c){return !c.hidden;});}
+  function step(){var v=vis();return v.length?v[0].getBoundingClientRect().width+20:300;}
+  function pad(n){return (n<10?'0':'')+n;}
+  function upd(){var v=vis(),w=step(),i=Math.round(car.scrollLeft/w),per=Math.max(1,Math.round(car.clientWidth/w));
+    var last=Math.min(v.length,i+per);cnt.textContent=(per>1?pad(i+1)+'–'+pad(last):pad(i+1))+' / '+pad(v.length);
+    prev.disabled=car.scrollLeft<5;next.disabled=car.scrollLeft+car.clientWidth>=car.scrollWidth-5;}
+  prev.addEventListener('click',function(){car.scrollBy({left:-step(),behavior:'smooth'});});
+  next.addEventListener('click',function(){car.scrollBy({left:step(),behavior:'smooth'});});
+  car.addEventListener('scroll',function(){window.requestAnimationFrame(upd);},{passive:true});
+  window.addEventListener('resize',upd);upd();
+
+  document.getElementById('chat-form').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target;
+    var subj='Portfolio enquiry: '+f.purpose.value+' from '+f.name.value;
+    var body=f.message.value+'\n\nPreferred time: '+f.time.value+'\nName: '+f.name.value+'\nEmail: '+f.email.value;
+    window.location.href='mailto:leanhthu695@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  });
+
+  var n=document.querySelectorAll('.gap').length,b=document.getElementById('draft-banner');
+  if(n){b.querySelector('span').textContent='Draft: '+n+' highlighted items still to fill before submitting.';b.hidden=false;}
+})();
+</script>
+</body>
+</html>
